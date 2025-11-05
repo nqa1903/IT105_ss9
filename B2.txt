@@ -1,0 +1,6 @@
+Tiêu chí				ERD (Entity Relationship Diagram)													Class Diagram
+Mục đích				Mô tả cấu trúc dữ liệu của hệ thống, xác định các thực thể (Entity) và mối quan hệ (Relationship) giữa chúng trong cơ sở dữ liệu.	Mô tả cấu trúc hướng đối tượng của hệ thống, bao gồm lớp (Class), thuộc tính, phương thức, và mối quan hệ giữa các lớp.
+Thành phần chính			Entity (thực thể), Attribute (thuộc tính), Relationship (mối quan hệ).									Class (lớp), Attribute (thuộc tính), Method (phương thức), Relationship (Association, Inheritance, Aggregation, Composition).
+Cách biểu diễn mối quan hệ		Dùng đường nối giữa các thực thể, thể hiện bội số (1–1, 1–n, n–n).									Dùng đường nối giữa các lớp, thể hiện mối quan hệ như kế thừa (inheritance), kết hợp (association), kết tập (aggregation) hoặc thành phần (composition).
+Sử dụng trong giai đoạn nào của dự án	Chủ yếu trong giai đoạn phân tích hệ thống để thiết kế mô hình cơ sở dữ liệu logic.							Sử dụng trong giai đoạn thiết kế hệ thống để mô tả cấu trúc và hành vi của phần mềm hướng đối tượng.
+Ví dụ					ERD của hệ thống bán sách gồm các thực thể: Sách, Tác giả, Khách hàng, Đơn hàng, Chi tiết đơn hàng.					Class Diagram của hệ thống bán sách gồm các lớp: Book, Author, Customer, Order, OrderDetail, với các thuộc tính và phương thức tương ứng.

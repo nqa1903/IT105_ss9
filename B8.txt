@@ -1,0 +1,50 @@
+Thực thể chính
+
+Ứng viên (Candidate)
+
+CandidateID (PK)
+
+FullName
+
+Email
+
+Phone
+
+Nhà tuyển dụng (Recruiter)
+
+RecruiterID (PK)
+
+CompanyName
+
+ContactEmail
+
+Phone
+
+Tin tuyển dụng (JobPosting)
+
+JobID (PK)
+
+Title
+
+Description
+
+PostedDate
+
+RecruiterID (FK) → Nhà tuyển dụng
+
+Hồ sơ ứng tuyển (Application) (Bảng trung gian cho quan hệ N–N giữa Candidate và JobPosting)
+
+ApplicationID (PK)
+
+CandidateID (FK) → Ứng viên
+
+JobID (FK) → Tin tuyển dụng
+
+ApplyDate
+
+Status (đang xử lý / phỏng vấn / từ chối / trúng tuyển)
+
+Mối quan hệ				Kiểu	Giải thích
+Candidate – JobPosting			N–N	Ứng viên có thể nộp nhiều tin, và mỗi tin có nhiều ứng viên. (Thể hiện qua bảng Application)
+Recruiter – JobPosting			1–N	Một nhà tuyển dụng có thể tạo nhiều tin tuyển dụng
+Application chứa CandidateID & JobID	—	Là bảng trung gian có thêm thuộc tính riêng (ngày nộp, trạng thái)

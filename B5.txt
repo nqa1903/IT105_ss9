@@ -1,0 +1,4 @@
+Tình huống									Thực thể liên quan		Kiểu quan hệ	Mô tả bằng sơ đồ		Giải thích / Lý do
+1. Một sinh viên có một mã sinh viên duy nhất					Sinh viên – Mã sinh viên	1 – 1		Student (1) ─── (1) StudentID	Mỗi sinh viên chỉ có một mã duy nhất, và mỗi mã chỉ thuộc về một sinh viên.
+2. Một khách hàng có thể đặt nhiều đơn hàng					Khách hàng – Đơn hàng		1 – N		Customer (1) ───< (N) Order	Một khách hàng có thể có nhiều đơn hàng, nhưng mỗi đơn hàng chỉ thuộc về một khách hàng duy nhất.
+3. Một sinh viên có thể học nhiều môn học, và mỗi môn học có nhiều sinh viên	Sinh viên – Môn học		N – N		Student (N) >───< (N) Subject	Mỗi sinh viên có thể học nhiều môn, và mỗi môn học có thể có nhiều sinh viên tham gia ⇒ cần thực thể trung gian Enrollment để biểu diễn.

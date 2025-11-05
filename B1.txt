@@ -1,0 +1,6 @@
+Tên thực thể		Miêu tả vai trò
+Sách			Là đối tượng chứa thông tin chi tiết về mỗi cuốn sách như tên sách, giá bán, mô tả, thể loại, năm xuất bản và mã ISBN.
+Tác giả			Là đối tượng lưu trữ thông tin về người sáng tác ra các cuốn sách, bao gồm tên, tiểu sử, quốc tịch và danh sách các tác phẩm đã xuất bản.
+Khách hàng		Là đối tượng lưu trữ thông tin người mua sách như họ tên, địa chỉ, số điện thoại, email, và lịch sử mua hàng.
+Đơn hàng		Là đối tượng thể hiện một giao dịch mua hàng của khách, bao gồm mã đơn hàng, ngày đặt, tổng giá trị, và trạng thái xử lý.
+Chi tiết đơn hàng	Là đối tượng mô tả chi tiết các sản phẩm trong từng đơn hàng, bao gồm mã sách, số lượng, giá bán từng sản phẩm, và liên kết giữa Sách và Đơn hàng.

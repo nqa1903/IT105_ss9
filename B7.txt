@@ -1,0 +1,49 @@
+Thực thể và thuộc tính chính
+
+1. Người dùng (User)
+
+UserID (PK)
+
+UserName
+
+Email
+
+Password
+
+2. Danh mục (Category)
+
+CategoryID (PK)
+
+CategoryName
+
+3. Bài viết (Post)
+
+PostID (PK)
+
+Title
+
+Content
+
+CreatedAt
+
+UserID (FK) → Người dùng
+
+CategoryID (FK) → Danh mục
+
+4. Bình luận (Comment)
+
+CommentID (PK)
+
+Content
+
+CreatedAt
+
+PostID (FK) → Bài viết
+
+UserID (FK) → Người dùng
+
+Mối quan hệ		Kiểu	Giải thích
+User – Post		1–N	Một người dùng có thể viết nhiều bài viết
+User – Comment		1–N	Một người dùng có thể gửi nhiều bình luận
+Category – Post		1–N	Một danh mục có thể chứa nhiều bài viết
+Post – Comment		1–N	Một bài viết có thể có nhiều bình luận

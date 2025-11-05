@@ -1,0 +1,13 @@
+Entity (Thực thể)		Attribute (Thuộc tính)		Kiểu dữ liệu		Vai trò
+User (Người dùng)		UserID				Integer			Khóa chính, định danh duy nhất cho mỗi người dùng.
+				FullName			Text			Lưu tên đầy đủ của người dùng.
+				Email				Text			Địa chỉ email dùng để đăng nhập và liên lạc.
+				Role				Text			Xác định vai trò của người dùng (ví dụ: “Học viên” hoặc “Giảng viên”).
+Course (Khóa học)		CourseID			Integer			Khóa chính, định danh duy nhất cho mỗi khóa học.
+				CourseName			Text			Tên khóa học được cung cấp.
+				Description			Text			Mô tả nội dung và mục tiêu của khóa học.
+				Duration			Integer			Thời lượng khóa học (tính theo giờ hoặc tuần).
+Enrollment (Đăng ký học)	EnrollmentID			Integer			Khóa chính, định danh duy nhất cho mỗi lần đăng ký.
+				UserID				Integer			Khóa ngoại, tham chiếu đến thực thể User.
+				CourseID			Integer			Khóa ngoại, tham chiếu đến thực thể Course.
+				EnrollmentDate			Date			Ngày người dùng đăng ký tham gia khóa học.
